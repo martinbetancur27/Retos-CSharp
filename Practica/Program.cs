@@ -4,7 +4,7 @@ while (retry)
 {
 
     Console.WriteLine("Que quieres hacer?");
-    Console.WriteLine("1. Buscador 2. Login 3. Retos");
+    Console.WriteLine("1. Buscador 2. Login 3. Retos 4. Herencia 5. Linq");
     string opcion = Console.ReadLine();
    
     switch(opcion)
@@ -17,6 +17,12 @@ while (retry)
             break;
         case "3":
             Retos.Main();
+            break;
+        case "4":
+            Herencia.Main();
+            break;
+        case "5":
+            Linq.Main();
             break;
         default:
             Console.WriteLine("Opción no válida");
